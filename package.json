@@ -1,0 +1,53 @@
+{
+	"name": "@19h47/windowsplitter",
+	"version": "1.0.0",
+	"description": "Window splitter controller with accessibility in mind",
+	"keywords": [
+		"windowsplitter",
+		"separator",
+		"accessibility",
+		"a11y",
+		"ES6"
+	],
+	"homepage": "https://github.com/19h47/19h47-windowsplitter#readme",
+	"bugs": {
+		"url": "https://github.com/19h47/19h47-windowsplitter/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git://github.com/19h47/19h47-windowsplitter.git"
+	},
+	"license": "ISC",
+	"author": "Jérémy Levron <jeremylevron@19h47.fr> (https://19h47.fr)",
+	"type": "module",
+	"files": [
+		"dist"
+	],
+	"main": "./dist/windowsplitter.umd.cjs",
+	"module": "./dist/windowsplitter.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/windowsplitter.js",
+			"require": "./dist/windowsplitter.umd.cjs"
+		}
+	},
+	"scripts": {
+		"dev": "vite",
+		"test": "vitest run",
+		"build": "vite build && tsc && vite build --config vite.config.docs.js",
+		"build:docs": "vite build --config vite.config.docs.js",
+		"deploy": "pnpm login && pnpm run build && pnpm publish --access public --no-git-checks"
+	},
+	"devDependencies": {
+		"@19h47/prettier-config": "^2.0.0",
+		"happy-dom": "^20.10.6",
+		"prettier": "^3.9.5",
+		"typescript": "^7.0.2",
+		"vite": "^8.1.4",
+		"vitest": "^4.1.10"
+	},
+	"packageManager": "pnpm@10.12.1",
+	"prettier": "@19h47/prettier-config"
+}
